@@ -21,7 +21,7 @@ class BookSeeder extends Seeder
             'cover_photo' => 'silent_blade.jpg',
             'genre_id' => 1,
             'author_id' => 1,
-            
+
         ]);
 
         Book::create([
